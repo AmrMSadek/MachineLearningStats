@@ -1,0 +1,431 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <author>Amr M. Sadek</author>
+ <class>MLStats</class>
+ <widget class="QMainWindow" name="MLStats">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1015</width>
+    <height>748</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="autoFillBackground">
+   <bool>true</bool>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QPushButton" name="ImportExcelFileButton">
+    <property name="geometry">
+     <rect>
+      <x>128</x>
+      <y>89</y>
+      <width>101</width>
+      <height>45</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Import Data</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>15</x>
+      <y>136</y>
+      <width>108</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;Data summary&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>3</x>
+      <y>2</y>
+      <width>1007</width>
+      <height>82</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Monotype Corsiva</family>
+      <pointsize>12</pointsize>
+      <italic>true</italic>
+      <bold>false</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(0, 0, 0);</string>
+    </property>
+    <property name="text">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-size:26pt; font-weight:700; color:#5555ff;&quot;&gt;Machine Learning Statistics&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+   </widget>
+   <widget class="QGroupBox" name="groupBox_2">
+    <property name="geometry">
+     <rect>
+      <x>29</x>
+      <y>525</y>
+      <width>449</width>
+      <height>148</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Data Quality Assessment</string>
+    </property>
+    <widget class="QSpinBox" name="variable_idx">
+     <property name="geometry">
+      <rect>
+       <x>164</x>
+       <y>19</y>
+       <width>73</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="toolTip">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+     <property name="minimum">
+      <number>1</number>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_4">
+     <property name="geometry">
+      <rect>
+       <x>6</x>
+       <y>26</y>
+       <width>172</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;Distribution representation&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="DataCleaning">
+     <property name="geometry">
+      <rect>
+       <x>8</x>
+       <y>67</y>
+       <width>92</width>
+       <height>42</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Clean data</string>
+     </property>
+    </widget>
+    <widget class="QComboBox" name="DataQualityAssessment">
+     <property name="geometry">
+      <rect>
+       <x>263</x>
+       <y>37</y>
+       <width>179</width>
+       <height>26</height>
+      </rect>
+     </property>
+     <item>
+      <property name="text">
+       <string>Select</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Error-bar representation</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Identify distribution</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Box-chart representation</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Data size assessment</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Correlation matrix</string>
+      </property>
+     </item>
+    </widget>
+    <widget class="QLabel" name="label_7">
+     <property name="geometry">
+      <rect>
+       <x>266</x>
+       <y>17</y>
+       <width>136</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Data quality assessment</string>
+     </property>
+    </widget>
+    <widget class="QCheckBox" name="ApplyFSA">
+     <property name="geometry">
+      <rect>
+       <x>8</x>
+       <y>104</y>
+       <width>92</width>
+       <height>42</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Apply FSA</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QGroupBox" name="groupBox">
+    <property name="geometry">
+     <rect>
+      <x>485</x>
+      <y>527</y>
+      <width>529</width>
+      <height>148</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Machine Learning Toolbox</string>
+    </property>
+    <widget class="QPushButton" name="RegMdls">
+     <property name="geometry">
+      <rect>
+       <x>385</x>
+       <y>24</y>
+       <width>134</width>
+       <height>56</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">QPushButton {
+    background-color: #30343b; /* Set a visible button background */
+    color: white; /* Make the text readable */
+    border: 1px solid #667080; /* Define the button outline */
+    border-radius: 5px; /* Round the corners */
+    padding: 6px 10px; /* Add space around the text */
+    min-height: 30px; /* Provide sufficient button height */
+}
+QPushButton:hover {
+    background-color: #424b59; /* Highlight the button when hovered */
+}
+QPushButton:pressed {
+    background-color: #20252d; /* Darken the button while pressed */
+}</string>
+     </property>
+     <property name="text">
+      <string>Regression ML 
+Models Toolbox</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="StandardMC">
+     <property name="geometry">
+      <rect>
+       <x>15</x>
+       <y>26</y>
+       <width>161</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Reference GCMC FSA</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="label_6">
+     <property name="geometry">
+      <rect>
+       <x>18</x>
+       <y>74</y>
+       <width>176</width>
+       <height>16</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Feature-selection analysis (FSA)</string>
+     </property>
+    </widget>
+    <widget class="QComboBox" name="FeatureSelectionAnalysis">
+     <property name="geometry">
+      <rect>
+       <x>15</x>
+       <y>91</y>
+       <width>169</width>
+       <height>26</height>
+      </rect>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QTableWidget" name="SummaryTbl">
+    <property name="geometry">
+     <rect>
+      <x>12</x>
+      <y>156</y>
+      <width>468</width>
+      <height>160</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_5">
+    <property name="geometry">
+     <rect>
+      <x>14</x>
+      <y>316</y>
+      <width>108</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;Characterizations&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+   </widget>
+   <widget class="QTableWidget" name="CharTbl">
+    <property name="geometry">
+     <rect>
+      <x>13</x>
+      <y>332</y>
+      <width>465</width>
+      <height>176</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QWidget" name="Axes01" native="true">
+    <property name="geometry">
+     <rect>
+      <x>489</x>
+      <y>116</y>
+      <width>519</width>
+      <height>388</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="CreateProblem">
+    <property name="geometry">
+     <rect>
+      <x>5</x>
+      <y>88</y>
+      <width>101</width>
+      <height>45</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Create Problem</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="AdjustFigure">
+    <property name="geometry">
+     <rect>
+      <x>896</x>
+      <y>86</y>
+      <width>111</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Figure Settings</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_8">
+    <property name="geometry">
+     <rect>
+      <x>929</x>
+      <y>5</y>
+      <width>79</width>
+      <height>79</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(0, 0, 127);</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>AI Face Studying a Bell Curve.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_9">
+    <property name="geometry">
+     <rect>
+      <x>375</x>
+      <y>55</y>
+      <width>49</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>v.1.0</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="SaveData">
+    <property name="geometry">
+     <rect>
+      <x>255</x>
+      <y>89</y>
+      <width>99</width>
+      <height>44</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Save Data</string>
+    </property>
+   </widget>
+   <widget class="QComboBox" name="SaveDataOptions">
+    <property name="geometry">
+     <rect>
+      <x>358</x>
+      <y>104</y>
+      <width>119</width>
+      <height>26</height>
+     </rect>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_3">
+    <property name="geometry">
+     <rect>
+      <x>364</x>
+      <y>87</y>
+      <width>108</width>
+      <height>16</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;Save  options&lt;/span&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1015</width>
+     <height>33</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
