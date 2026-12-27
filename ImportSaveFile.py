@@ -1,7 +1,6 @@
 from PyQt6 import QtWidgets, QtCore
 import joblib
 import pandas as pd
-from torch import layout
 from AppStyleConfiguations import get_table_data
 import numpy as np
 import pandas as pd

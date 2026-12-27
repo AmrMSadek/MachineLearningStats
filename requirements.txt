@@ -1,0 +1,15 @@
+numpy==2.4.0
+pandas==2.3.3
+scipy==1.16.3
+matplotlib==3.10.8
+PyQt6==6.11.0
+scikit-learn==1.8.0
+statsmodels==0.14.6
+pygam==0.12.0
+skrebate==0.62
+joblib==1.5.3
+openpyxl==3.1.5
+xlrd
+ipython==9.10.0
+ipykernel==7.2.0
+jupyterlab==4.5.6
