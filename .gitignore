@@ -15,3 +15,6 @@ Untitled*.ipynb
 
 # Local environment settings
 .env
+/synthetic data/
+/01_5N.mlstats
+/02_10N.mlstats
